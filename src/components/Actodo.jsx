@@ -2,6 +2,8 @@ import Header from './Header';
 import Cards from './TodoCards';
 import AddList from './AddList';
 import { useLocation } from 'react-router';
+
+//main component
 function Actodo() {
     const location = useLocation();
     return (<div>
